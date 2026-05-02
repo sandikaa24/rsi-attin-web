@@ -1,12 +1,10 @@
 const nextConfig = {
   images: {
-    dangerouslyAllowLocalIP: true,
     remotePatterns: [
       {
-        protocol: "http",
-        hostname: "localhost",
-        port: "1337",
-        pathname: "/uploads/**",
+        protocol: "https",
+        hostname: "hospitable-bear-ebe0bbb3f0.media.strapiapp.com",
+        pathname: "/**",
       },
     ],
   },
